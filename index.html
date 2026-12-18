@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mahalla — Elektron e’lonlar va xizmatlar katalogi</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="theme0">
+      <header>
+        <a class="brand" href="#">
+          <img src="icons/Megaphone01.svg" class="icon" alt="" />
+          Mahalla
+        </a>
+        <nav>
+          <a href="#catalog">E’lonlar</a>
+          <a href="#guide">Buyurtma jarayoni</a>
+          <a href="#plan">Xizmatga so‘rov</a>
+          <a href="reja.html">E’lon qoidalari</a>
+        </nav>
+        <button id="saved" aria-pressed="false">
+          <img src="icons/Bookmark01.svg" class="icon" alt="" />
+          Saqlangan
+          <b id="number">0</b>
+        </button>
+      </header>
+      <main>
+        <div class="hero">
+          <div>
+            <small>Mahalla &nbsp; / &nbsp; ANDIJON</small>
+            <h1>Kerakli xizmatni yaqin joydan toping</h1>
+            <p>
+              Andijondagi namunaviy xizmatlarni hudud bo‘yicha saralang yoki o‘zingizning e’loningizni
+              qo‘shing.
+            </p>
+            <a class="primary" href="#catalog">
+              E’lonlar
+              <img src="icons/ArrowDown01.svg" class="icon" alt="" />
+            </a>
+          </div>
+          <img src="rasmlar/cover.jpg" alt="Mahalla" />
+        </div>
+        <section id="catalog">
+          <div class="bar">
+            <h2>E’lonlar</h2>
+            <label class="search">
+              <img src="icons/Search01.svg" class="icon" alt="" />
+              <input
+                id="search"
+                type="search"
+                placeholder="E’lonlar bo‘yicha qidirish"
+                aria-label="Qidirish"
+              />
+            </label>
+          </div>
+          <div class="bar">
+            <div class="tabs">
+              <button class="tab" aria-pressed="true">Barchasi</button>
+              <button class="tab" aria-pressed="false">Markaz</button>
+              <button class="tab" aria-pressed="false">Bog‘ishamol</button>
+              <button class="tab" aria-pressed="false">Masofadan</button>
+            </div>
+            <small id="count" role="status"></small>
+          </div>
+          <div class="grid">
+            <div class="card" data-group="Markaz" data-id="0">
+              <img class="photo" src="rasmlar/0.jpg" alt="Noutbuk sozlash" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Noutbuk sozlash — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Markaz</small>
+                <h3>Noutbuk sozlash</h3>
+                <p>
+                  Operatsion tizim sozlamalarini ko‘rish, printer ulash va yangilanishlarni
+                  tekshirish. Bir qurilma uchun.
+                </p>
+                <div class="bottom">
+                  <strong>90 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-group="Bog‘ishamol" data-id="1">
+              <img class="photo" src="rasmlar/1.jpg" alt="Afishalar dizayni" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Afishalar dizayni — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Bog‘ishamol</small>
+                <h3>Afishalar dizayni</h3>
+                <p>Tadbir uchun A3 o‘lchamli maket. Matn va tadbir sanasini oldindan tayyorlang.</p>
+                <div class="bottom">
+                  <strong>180 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-group="Masofadan" data-id="2">
+              <img class="photo" src="rasmlar/2.jpg" alt="Matn tahriri" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Matn tahriri — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Masofadan</small>
+                <h3>Matn tahriri</h3>
+                <p>Bir sahifalik o‘zbekcha matn imlosini tahrirlash va takliflarni belgilash.</p>
+                <div class="bottom">
+                  <strong>25 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-group="Markaz" data-id="3">
+              <img class="photo" src="rasmlar/3.jpg" alt="Suratga olish" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Suratga olish — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Markaz</small>
+                <h3>Suratga olish</h3>
+                <p>Bir soatlik portret fotosessiyasi. Besh kadrga rang ishlovi kiradi.</p>
+                <div class="bottom">
+                  <strong>350 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-group="Masofadan" data-id="4">
+              <img class="photo" src="rasmlar/4.jpg" alt="Jadval tayyorlash" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Jadval tayyorlash — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Masofadan</small>
+                <h3>Jadval tayyorlash</h3>
+                <p>Ro‘yxatlarni tartiblash, formulali jadval tuzish va PDF nusxasini tayyorlash.</p>
+                <div class="bottom">
+                  <strong>65 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-group="Bog‘ishamol" data-id="5">
+              <img class="photo" src="rasmlar/5.jpg" alt="Gul parvarishi" />
+              <button
+                type="button"
+                class="bookmark"
+                aria-label="Gul parvarishi — saqlash"
+                aria-pressed="false"
+              >
+                <img src="icons/Bookmark01.svg" class="icon" alt="" />
+              </button>
+              <div class="text">
+                <small>Bog‘ishamol</small>
+                <h3>Gul parvarishi</h3>
+                <p>
+                  Uy gullarini ko‘chirib ekish va tuproq aralashmasini tanlash. Idish narxi kirmaydi.
+                </p>
+                <div class="bottom">
+                  <strong>85 000 so‘m / xizmat</strong>
+                  <button type="button" class="open">
+                    Batafsil
+                    <img src="icons/ArrowRight01.svg" class="icon" alt="" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="empty" hidden>
+            <p>Bu tanlovga mos natija topilmadi.</p>
+            <button class="outline" id="reset">Barchasini ko‘rish</button>
+          </div>
+        </section>
+        <section>
+          <h2>E’lon berish</h2>
+          <form id="post">
+            <label>
+              Xizmat
+              <input id="service" maxlength="60" required />
+            </label>
+            <label>
+              Tuman
+              <input id="district" maxlength="40" required />
+            </label>
+            <label>
+              Narx, so‘m
+              <input id="amount" type="number" min="1" required />
+            </label>
+            <button class="primary">Joylash</button>
+          </form>
+          <div id="ads"></div>
+        </section>
+        <section id="guide">
+          <small>Mahalla</small>
+          <h2>Buyurtma jarayoni</h2>
+          <div class="steps">
+            <h3>
+              <b>01</b>
+              Hududni belgilang
+            </h3>
+            <h3>
+              <b>02</b>
+              Ish hajmini yozing
+            </h3>
+            <h3>
+              <b>03</b>
+              Taklifni saqlang
+            </h3>
+          </div>
+        </section>
+        <section id="plan">
+          <div>
+            <small>Mahalla</small>
+            <h2>Xizmatga so‘rov</h2>
+            <p>
+              Tanlovingiz asosida buyurtma faylini tayyorlang. Narxlar namunaviy. Ma’lumot serverga
+              yuborilmaydi. Natija tashkilot tomonidan tasdiqlanmagan.
+            </p>
+            <h3 id="picked"></h3>
+            <p id="info"></p>
+            <h2 id="total" aria-live="polite"></h2>
+          </div>
+          <form id="request">
+            <label>
+              E’lonlar
+              <select id="option">
+                <option value="90000">Noutbuk sozlash · 90 000 so‘m / xizmat</option>
+                <option value="180000">Afishalar dizayni · 180 000 so‘m / xizmat</option>
+                <option value="25000">Matn tahriri · 25 000 so‘m / xizmat</option>
+                <option value="350000">Suratga olish · 350 000 so‘m / xizmat</option>
+                <option value="65000">Jadval tayyorlash · 65 000 so‘m / xizmat</option>
+                <option value="85000">Gul parvarishi · 85 000 so‘m / xizmat</option>
+              </select>
+            </label>
+            <div class="pair">
+              <label>
+                Sana
+                <input id="date" type="date" required />
+              </label>
+
+              <label>
+                Ism
+                <input
+                  id="name"
+                  required
+                  pattern=".*\S.*"
+                  maxlength="60"
+                  placeholder="Ism kiriting"
+                />
+              </label>
+            </div>
+            <label>
+              Ish hajmi va hudud
+              <textarea maxlength="1000" id="note" placeholder="Matn yozing…"></textarea>
+            </label>
+            <button class="primary">Buyurtma · TXT olish</button>
+            <button class="outline" type="submit" id="mail">Xat loyihasini ochish</button>
+            <small>Qabul qiluvchini pochta dasturida kiriting.</small>
+            <p id="message" role="status"></p>
+          </form>
+        </section>
+        <section id="faq">
+          <h2>Ko‘p so‘raladigan savollar</h2>
+          <details>
+            <summary>Yangi e’lon kimga ko‘rinadi?</summary>
+            <p>U faqat shu brauzerda saqlanadi. E’lonni o‘zingiz o‘chirishingiz mumkin.</p>
+          </details>
+          <details>
+            <summary>Tanlov qayerda saqlanadi?</summary>
+            <p>
+              Xatcho‘plar ushbu brauzer xotirasida saqlanadi. Boshqa qurilmaga olib o‘tish uchun
+              faylni yuklab oling.
+            </p>
+          </details>
+          <details>
+            <summary>So‘rovni qanday topshiraman?</summary>
+            <p>
+              Shaklni to‘ldiring. Olingan faylni ko‘rib chiqib, o‘zingiz tanlagan tashkilotga taqdim
+              eting. Bu o‘quv loyihasi.
+            </p>
+          </details>
+        </section>
+      </main>
+      <footer>
+        <strong>Mahalla</strong>
+        <a href="#faq">Savollar</a>
+        <a href="Manbalar.txt">Manbalar</a>
+        <a href="#">Yuqoriga</a>
+      </footer>
+      <dialog aria-label="Batafsil ma’lumot" id="detail0">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/0.jpg" alt="Noutbuk sozlash" />
+        <div class="panel">
+          <small>Markaz &nbsp; / &nbsp; 90 000 so‘m / xizmat</small>
+          <h2>Noutbuk sozlash</h2>
+
+          <p>
+            Operatsion tizim sozlamalarini ko‘rish, printer ulash va yangilanishlarni tekshirish. Bir
+            qurilma uchun.
+          </p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/0.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog aria-label="Batafsil ma’lumot" id="detail1">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/1.jpg" alt="Afishalar dizayni" />
+        <div class="panel">
+          <small>Bog‘ishamol &nbsp; / &nbsp; 180 000 so‘m / xizmat</small>
+          <h2>Afishalar dizayni</h2>
+
+          <p>Tadbir uchun A3 o‘lchamli maket. Matn va tadbir sanasini oldindan tayyorlang.</p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/1.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog aria-label="Batafsil ma’lumot" id="detail2">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/2.jpg" alt="Matn tahriri" />
+        <div class="panel">
+          <small>Masofadan &nbsp; / &nbsp; 25 000 so‘m / xizmat</small>
+          <h2>Matn tahriri</h2>
+
+          <p>Bir sahifalik o‘zbekcha matn imlosini tahrirlash va takliflarni belgilash.</p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/2.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog aria-label="Batafsil ma’lumot" id="detail3">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/3.jpg" alt="Suratga olish" />
+        <div class="panel">
+          <small>Markaz &nbsp; / &nbsp; 350 000 so‘m / xizmat</small>
+          <h2>Suratga olish</h2>
+
+          <p>Bir soatlik portret fotosessiyasi. Besh kadrga rang ishlovi kiradi.</p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/3.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog aria-label="Batafsil ma’lumot" id="detail4">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/4.jpg" alt="Jadval tayyorlash" />
+        <div class="panel">
+          <small>Masofadan &nbsp; / &nbsp; 65 000 so‘m / xizmat</small>
+          <h2>Jadval tayyorlash</h2>
+
+          <p>Ro‘yxatlarni tartiblash, formulali jadval tuzish va PDF nusxasini tayyorlash.</p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/4.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog aria-label="Batafsil ma’lumot" id="detail5">
+        <button class="close" aria-label="Yopish">
+          <img src="icons/Cancel01.svg" class="icon" alt="" />
+        </button>
+        <img class="full" src="rasmlar/5.jpg" alt="Gul parvarishi" />
+        <div class="panel">
+          <small>Bog‘ishamol &nbsp; / &nbsp; 85 000 so‘m / xizmat</small>
+          <h2>Gul parvarishi</h2>
+
+          <p>Uy gullarini ko‘chirib ekish va tuproq aralashmasini tanlash. Idish narxi kirmaydi.</p>
+          <p>Tanlash tugmasi orqali buyurtma uchun kerakli maydonlarga o‘ting.</p>
+          <div class="actions">
+            <button class="choose primary">Tanlash</button>
+            <a class="outline" href="matn/5.txt" download>Matnni olish</a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </body>
+</html>
